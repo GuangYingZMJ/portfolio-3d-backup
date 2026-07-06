@@ -1,0 +1,12 @@
+# Wrangler cache
+.wrangler/
+# Temp files
+_*.js
+_*.txt
+_*.css
+_*.html
+*.tmp.mp4
+# Node
+node_modules/
+package.json
+package-lock.json
